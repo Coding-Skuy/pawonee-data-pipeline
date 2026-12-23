@@ -1,5 +1,7 @@
 # pawonee-data-pipeline
 
+> **Core bisnis Pawonee:** Pawonee adalah asisten memasak di tangan orang yang memasak setiap hari, baik ibu di rumah maupun pelaku usaha kuliner kecil seperti penjual makanan pinggir jalan. [Selengkapnya](https://github.com/Coding-Skuy/Pawonee-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Pipa data Pawonee — **Divisi Pawonee (AI Cooking Assistant)**, org `Coding-Skuy`. Mengumpulkan peristiwa resep/preferensi dan menerbitkan **sinyal untuk Pedaree**. Bagian dari arsitektur **Opsi A ChefGenie**.
 
 - TownHall: [Coding-Skuy/Pawonee-TownHall](https://github.com/Coding-Skuy/Pawonee-TownHall).
